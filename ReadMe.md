@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on hands-on cybersecurity labs and wireless security audits<br>👯 I’m looking to collaborate on security projects, CTFs, and practical testing labs<br>🤝 I’m looking for help with breaking into an InfoSec role—open to referrals, advice, or interview prep<br>🌱 I’m currently learning deeper cloud security, incident response, and SIEM monitoring<br>💬 Ask me about Kali Linux, Wi-Fi auditing, or practical security testing<br>⚡ Fun fact: The first computer virus (Creeper) wasn't even malicious—it just popped up saying, *"I'm the creeper, catch me if you can!"*
+🔭 I’m currently working on hands-on cybersecurity labs and wireless security audits<br>👯 I’m looking to collaborate on security projects, CTFs, and practical testing labs<br>🤝 I’m looking for help with breaking into an InfoSec role open to referrals, advice, or interview prep<br>🌱 I’m currently learning deeper cloud security, incident response, and SIEM monitoring<br>💬 Ask me about Kali Linux, Wi-Fi auditing, or practical security testing<br>⚡ Fun fact: The first computer virus (Creeper) wasn't even malicious—it just popped up saying, *"I'm the creeper, catch me if you can!"*
 
 
 ## 🌐 Socials:
